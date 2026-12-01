@@ -97,5 +97,16 @@
     "firstTweetText": "Güneş Sistemi büyüklüğündeki gaz mermileri, gizemli bir merkezi kaynaktan saniyede 400 kilometre hızla yayılarak Orion Bulutsusu'nun üst kısımlarında mavi renkte parlayan uçlar ve ısıtılmış hidrojen izleri oluşturmaktadır.",
     "secondTweetId": "2127460882833977693",
     "secondTweetText": "Şili'deki 8,1 metre çaplı Gemini Güney teleskobunda beş lazer rehber yıldız kullanan uyarlanabilir optik sistemi GeMS sayesinde Dünya atmosferinin bulanıklaştırıcı etkileri telafi edilerek bu ayrıntılı görüntü elde edilmiştir."
+  },
+  {
+    "timestamp": "2026-12-01T08:11:52.441Z",
+    "apodDate": "2017-08-28",
+    "title": "A Fleeting Double Eclipse of the Sun",
+    "apodUrl": "https://science.nasa.gov/image-article/apod-2017-august-28-a-fleeting-double-eclipse-of-the-sun/",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2017/august/ISSeclipse_Tang_1221.jpg?w=1221&h=818&fit=clip",
+    "firstTweetId": "2127677042741375104",
+    "firstTweetText": "Kuzey Amerika'daki son güneş tutulması sırasında, Ay ile Uluslararası Uzay İstasyonunun Güneş diskini aynı anda kat etmesiyle çok nadir görülen ikili bir tutulma gerçekleşmiştir.",
+    "secondTweetId": "2127677044159054082",
+    "secondTweetText": "Kaliforniya'daki Huron bölgesinden hidrojen renginde çekilen bu kompozit fotoğraf, İstasyonun flulaşmaması için binde bir saniyenin altındaki pozlama süreleriyle Güneş'in kromosfer katmanını gözler önüne sermektedir."
   }
 ]
