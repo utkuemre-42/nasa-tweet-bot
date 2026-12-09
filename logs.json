@@ -218,5 +218,16 @@
     "firstTweetText": "Gökyüzündeki parlak bir ışığın uçak, yapay uydu veya Venüs ve Mars gibi bir gezegen olup olmadığını anlamak, birkaç dakikalık dikkatli gözlem ve şehir ışıkları ile olan mesafe gibi çevresel faktörlerin değerlendirilmesiyle mümkündür.",
     "secondTweetId": "2130356713773551784",
     "secondTweetText": "Uzak ufuk çizgisine yakın seyreden uçakların düşük görünen hareketi bazen parlak gezegenlerle karıştırılmasına yol açsa da, bu durum birkaç dakika içerisindeki konum değişiklikleri takip edilerek kolaylıkla ayırt edilebilir."
+  },
+  {
+    "timestamp": "2026-12-09T03:07:00.722Z",
+    "apodDate": "2020-10-22",
+    "title": "Tagging Bennu",
+    "apodUrl": "https://science.nasa.gov/image-article/apod-2020-october-22-tagging-bennu/",
+    "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/astro/programs/cosmic-origins/images/misc/news-thumbnail.png?w=594&h=516&fit=clip",
+    "firstTweetId": "2130499424577356246",
+    "firstTweetText": "OSIRIS-REx aracına ait mekanik kol, Bennu gök taşının engebeli zeminine dokunarak yüzeydeki parçaları ezerken görülüyor.",
+    "secondTweetId": "2130499425957277980",
+    "secondTweetText": "SamCam kamerasıyla Dünya'dan 321 milyon kilometre uzaktaki Nightingale bölgesinde kaydedilen bu teknik işlemde, gevşek regoliti hazneye doldurmak amacıyla basınçlı nitrojen gazı püskürtülmüştür."
   }
 ]
