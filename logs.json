@@ -427,5 +427,16 @@
     "firstTweetText": "Aslan takımyıldızının sönük yıldızları önünden süzülen yıldızlararası ziyaretçi 3I/ATLAS, derin pozlamada belirginleşen yeşilimsi koması, sarımsı toz kuyruğu ve mavimsi iyon kuyruğuyla büyüleyici bir görünüm sergiliyor.",
     "secondTweetId": "2135010982556795016",
     "secondTweetText": "Dünya'ya yaklaşık dokuz yüz ışık saniyesi uzaklıktan geçiş yapan bu gök cismi, saniyede altmış dört kilometrelik hiperbolik süratiyle Güneş Sistemi'nin kütleçekiminden kurtularak dış uzaya doğru yol almaktadır."
+  },
+  {
+    "timestamp": "2026-12-21T23:56:54.835Z",
+    "apodDate": "2022-10-15",
+    "title": "GRB 221009A",
+    "apodUrl": "https://science.nasa.gov/image-article/apod-2022-october-15-grb-221009a/",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2022/october/LAT_221009A_burst_opt_1080.gif",
+    "firstTweetId": "2135162626627772701",
+    "firstTweetText": "Söz konusu canlandırma, Samanyolu hattından uzanan durağan gama fon aydınlığı eşliğinde, çöken dev bir yıldızın kalbinde yeni bir kara deliğin oluşumunu simgeleyen ani parlamayı kadrajın merkezinde gözler önüne sermektedir.",
+    "secondTweetId": "2135162628397744563",
+    "secondTweetText": "İki milyar ışık yılı mesafeden gelen GRB 221009A patlaması, alçak Dünya yörüngesindeki Fermi Teleskobu tarafından yüz milyon elektronvoltu aşan foton verileri kullanılarak on saati aşkın süre boyunca izlenmiştir."
   }
 ]
