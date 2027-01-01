@@ -658,5 +658,16 @@
     "firstTweetText": "Kızıl Gezegen'in yüzeyindeki Olympus Mons volkanı, Terra Sirenum bölgesi ve Gale krateri gibi belirgin coğrafi özellikler, Dünya'dan iki gün arayla çekilen bu iki karede net bir şekilde görülmektedir.",
     "secondTweetId": "2138771985161195633",
     "secondTweetText": "Singapur'daki bir çatı teleskopuyla Kasım ayı sonunda ve Dünya'dan yaklaşık 82 milyon kilometre mesafede kaydedilen bu görüntüler, aralık ayındaki karşı konuma yaklaşan Mars'ın üç boyutlu incelenmesine olanak tanır."
+  },
+  {
+    "timestamp": "2027-01-01T14:15:57.636Z",
+    "apodDate": "2024-11-15",
+    "title": "Apollo 12 and Surveyor 3",
+    "apodUrl": "https://science.nasa.gov/image-article/apod-2024-november-15-apollo-12-and-surveyor-3/",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2024/november/KF-ApAn48-7133-4.jpg",
+    "firstTweetId": "2139002690550350181",
+    "firstTweetText": "Kasım 1969 tarihli üç boyutlu anaglif, Fırtınalar Okyanusu tabanındaki küçük krater yamacında duran Surveyor 3 robotik keşif sondasını inceleyen Apollo 12 astronotu Pete Conrad ile ufukta beliren Intrepid modülünü yansıtmaktadır.",
+    "secondTweetId": "2139002693373030827",
+    "secondTweetText": "İki insan gözü arasındaki mesafeyi modelleyen AS12-48-7133 ve AS12-48-7134 referanslı yüzey fotoğraflarından üretilen stereo kompozisyon, donanımların Ay zemininde birbirine 200 metreden daha yakın konuşlandığını kanıtlamaktadır."
   }
 ]
